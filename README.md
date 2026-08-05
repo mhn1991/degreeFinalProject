@@ -50,4 +50,4 @@ Useful flags (see `src/main.rs`):
 
 ## Background
 
-Written as part of a BSc Computer Science final-year project (University of Sussex, 2018) investigating whether Rust could reproduce the performance characteristics of a state-of-the-art C/C++ SAT solver, using a small number of targeted `unsafe` blocks (bounds-check elision in hot paths) where profiling justified it. The full write-up, including benchmark methodology and results, is included in the project's accompanying report.
+Written as part of a BSc Computer Science final-year project (University of Sussex, 2018) investigating whether Rust could reproduce the performance characteristics of a state-of-the-art C/C++ SAT solver, using a small number of targeted `unsafe` blocks (bounds-check elision in hot paths) where profiling justified it. The full write-up, including benchmark methodology and results, is in [`docs/report.pdf`](docs/report.pdf).
